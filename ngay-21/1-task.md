@@ -53,6 +53,7 @@ Luật trích chung:
 
 - Với **mọi intent**, vẫn trích các trường khách nói rõ và có giá trị hợp lệ (A05: `ngoai_pham_vi` nhưng vẫn có `from = Hà Nội`, `date`, `seats`).
 - `seat_type` **không** nằm trong `missing`.
+- **[đã chốt, thêm khi soát A26]** Tên thứ **không kèm** "này" hoặc "tuần sau" ("tối thứ 6") là mơ hồ (tuần này hay tuần sau?), nên `date` để trống. Ngoại lệ: thứ đó được neo vào một ngày đã rõ trong cùng tin, ví dụ A20 "từ thứ Sáu **này** sang thứ Bảy" thì thứ Bảy là 2026-12-12.
 - **[đã chốt]** Giờ có ghi buổi ("9h tối", "10h đêm", "6h sáng") quy về 24h rồi đối chiếu lịch. Giờ không ghi buổi ("chuyến 10h") chỉ được điền khi đúng một cách hiểu (10:00 hoặc 22:00) khớp lịch tuyến đó.
 - **[đã chốt]** Buổi chung chung ("chuyến tối", "chuyến sáng") chỉ được điền nếu tuyến có **đúng 1** chuyến thuộc buổi đó **và** khách dùng từ chỉ rõ giờ đó. Nếu không thì để trống. Mặc định coi là mơ hồ, không đoán thay khách.
 - **[đã chốt]** Ngày dạng `dd/mm` không có năm lấy lần gần nhất **từ hôm nay trở đi** (`15/1` thành `2027-01-15`).

@@ -12,7 +12,8 @@ Tự giải từng ca trước khi xem ground truth. Ghi rõ ca đã sửa, lý 
 
 | Mã ca | Ground truth AI đề xuất | Tôi sửa thành | Lý do theo đặc tả |
 |---|---|---|---|
-| — | — | — | Không sửa ground truth ca nào sau khi tự giải. Chỉ xử lý A13 (NEEDS_REVIEW) ở mục dưới |
+| A26 | `date = 2026-12-11`, `missing` trống | `date` trống, `missing = date` | Khách viết "tối thứ 6" **không có chữ "này"**, nên có thể là thứ Sáu tuần này (11/12) hoặc tuần sau (18/12). AI đã tự chọn tuần này, tức là đoán thay khách, trái luật "không đoán ngày khi khách nói mơ hồ". Đã thêm luật vào 1-task.md |
+| A20 | `date = 2026-12-12` | Giữ nguyên | Kiểm lại theo luật mới: "thứ Bảy" không có "này" nhưng được neo vào "từ thứ Sáu **này**", nên rõ là 12/12 |
 
 ## Soát chéo 5 ca với bạn cùng bàn
 
