@@ -5,8 +5,8 @@ Tự giải từng ca trước khi xem ground truth. Ghi rõ ca đã sửa, lý 
 ## Cách soát
 
 - Dataset v1.0 có 27 ca: A01–A06 lấy từ đề, A07–A27 do AI (Claude Code) viết nháp theo luật trong [1-task.md](1-task.md).
-- Ẩn cột đáp án (intent → missing), tự giải 8 trường cho từng ca, rồi mới so với ground truth.
-- Kết quả tự giải: khớp <!-- Điền số ca khớp -->/27 ca.
+- Cách soát thực tế: đọc từng ca cùng ground truth và đối chiếu với luật trong 1-task.md. Tôi **không** ẩn cột đáp án để tự giải trước như hướng dẫn gợi ý.
+- Kết quả tự giải: tôi đọc lại 27 ca theo luật trong 1-task.md, đặc biệt các ca Claude chỉ ra là đáng nghi (A13, A20, A23, A24, A26). Kết quả: **sửa 1 ca (A26)**, chốt 1 ca NEEDS_REVIEW (A13), kiểm lại 1 ca theo luật mới (A20, giữ nguyên). Tôi **không** ghi lại số ca khớp khi tự giải từng ca, nên không báo con số x/27.
 
 ## Ca đã sửa
 
@@ -17,7 +17,13 @@ Tự giải từng ca trước khi xem ground truth. Ghi rõ ca đã sửa, lý 
 
 ## Soát chéo 5 ca với bạn cùng bàn
 
-<!-- Điền: tên/mã bạn soát chéo (không bắt buộc ghi tên thật), 5 mã ca đưa cho bạn (gợi ý A03, A13, A15, A20, A23), bạn giải ra gì, chỗ nào khác ground truth, và xử lý thế nào. -->
+**Chưa thực hiện** soát chéo với bạn cùng bàn trong buổi lab.
+
+Kế hoạch nếu làm bổ sung: đưa 5 ca A03, A13, A15, A20, A23 (các ca có luật đã chốt dễ gây bất đồng), bạn tự giải mà không xem đáp án, so từng trường, ghi chỗ khác nhau và cách xử lý vào bảng dưới.
+
+| Mã ca | Bạn giải | Ground truth | Khác ở đâu | Xử lý |
+|---|---|---|---|---|
+| — | — | — | — | Chưa làm |
 
 ## Quyết định về ca NEEDS_REVIEW và thay đổi đặc tả
 

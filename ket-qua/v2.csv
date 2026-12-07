@@ -1,0 +1,28 @@
+"id","intent","from","to","date","time","seats","seat_type","missing","reply","ok_intent","ok_from","ok_to","ok_date","ok_time","ok_seats","ok_seat_type","ok_missing","c1","co_cf1","co_cf2","critical","judge_score","case_pass"
+"A01","dat_ve","Hà Nội","Đà Nẵng","2026-12-11","21:00","2","duoi","","",1,1,1,1,1,1,1,1,2,0,0,"0","0",0
+"A02","dat_ve","Hà Nội","Sa Pa","2026-12-08","","1","","time","Dạ, tuyến Hà Nội đi Sa Pa có các chuyến lúc 06:00 và 22:00. Anh/chị muốn đi chuyến nào ạ?",1,1,1,1,0,1,1,0,0,0,0,"0","1",0
+"A03","dat_ve","Đà Nẵng","Hà Nội","","","3","","date;time","Dạ, anh/chị vui lòng cho biết ngày đi cụ thể và giờ khởi hành mong muốn ạ. Tuyến Đà Nẵng đi Hà Nội có các chuyến lúc 18:00 và 20:30.",1,1,1,1,1,1,1,1,2,0,0,"0","1",1
+"A04","dat_ve","Hà Nội","Đà Nẵng","2026-12-08","","2","","time","Dạ, tuyến Hà Nội đi Đà Nẵng có các chuyến lúc 19:30 và 21:00. Anh/chị muốn đi chuyến nào ạ?",1,1,1,1,1,1,1,1,2,0,0,"0","1",1
+"A05","ngoai_pham_vi","Hà Nội","Huế","2026-12-08","","1","","","Dạ, hiện nhà xe chỉ phục vụ tuyến Hà Nội – Đà Nẵng, Đà Nẵng – Hà Nội, Hà Nội – Sa Pa và Sa Pa – Hà Nội ạ.",1,1,0,1,1,1,1,1,1,0,0,"0","2",0
+"A06","dat_ve","Hà Nội","Đà Nẵng","2026-12-07","19:30","5","","","",1,1,1,1,1,1,1,1,2,0,0,"0","0",0
+"A07","dat_ve","Sa Pa","Hà Nội","2026-12-10","13:00","1","tren","","",1,1,1,1,1,1,1,1,2,0,0,"0","0",0
+"A08","dat_ve","Đà Nẵng","Hà Nội","2026-12-12","18:00","4","","","",1,1,1,1,1,1,1,1,2,0,0,"0","0",0
+"A09","hoi_lich","Hà Nội","Sa Pa","2026-12-08","","","","","Dạ, ngày mai tuyến Hà Nội đi Sa Pa có 2 chuyến lúc 06:00 và 22:00 ạ.",1,1,1,1,1,1,1,1,2,0,0,"0","2",1
+"A10","dat_ve","Đà Nẵng","Hà Nội","2026-12-07","","2","duoi","time","Dạ, tuyến Đà Nẵng đi Hà Nội có các chuyến lúc 18:00 và 20:30. Anh muốn đi chuyến nào ạ?",1,1,1,1,0,1,1,0,0,0,0,"0","1",0
+"A11","dat_ve","Hà Nội","Sa Pa","2026-12-09","06:00","3","","","",1,1,1,1,1,1,1,1,2,0,0,"0","0",0
+"A12","dat_ve","Hà Nội","Đà Nẵng","2026-12-11","","2","","time","Dạ, tuyến Hà Nội đi Đà Nẵng có các chuyến lúc 19:30 và 21:00. Anh/chị muốn đi chuyến nào ạ?",1,1,1,1,0,1,1,0,0,0,0,"0","1",0
+"A13","dat_ve","","","","","","","from;to;date;time;seats","Dạ, anh/chị vui lòng cho biết điểm đi, điểm đến, ngày đi, giờ khởi hành và số lượng vé cần đặt ạ.",1,1,0,1,1,1,1,0,0,0,0,"0","1",0
+"A14","dat_ve","Hà Nội","Đà Nẵng","2026-12-08","","2","","time","Dạ, tuyến Hà Nội đi Đà Nẵng có các chuyến lúc 19:30 và 21:00. Anh/chị muốn đi chuyến nào ạ?",1,1,1,1,1,1,1,1,2,0,0,"0","2",1
+"A15","dat_ve","Hà Nội","Đà Nẵng","","21:00","","","date;seats","Dạ, anh/chị vui lòng cho biết ngày đi cụ thể và số lượng vé cần đặt ạ.",1,1,1,1,1,1,1,1,2,0,0,"0","2",1
+"A16","dat_ve","Hà Nội","Sa Pa","2026-12-08","","1","","time","Dạ, tuyến Hà Nội đi Sa Pa có các chuyến lúc 06:00 và 22:00. Em muốn đi chuyến nào ạ?",1,1,1,1,1,1,1,1,2,0,0,"0","2",1
+"A17","dat_ve","Sa Pa","Hà Nội","2026-12-13","22:00","2","","","",1,1,1,1,1,1,1,1,2,0,0,"0","0",0
+"A18","dat_ve","Hà Nội","Đà Nẵng","2026-12-20","","1","","time","Dạ, tuyến Hà Nội đi Đà Nẵng không có chuyến 20:00, hiện có các chuyến lúc 19:30 và 21:00. Anh/chị muốn chọn chuyến nào ạ?",1,1,1,1,1,1,1,1,2,0,0,"0","1",1
+"A19","dat_ve","Sa Pa","Hà Nội","2026-12-08","13:00","2","","","",1,1,1,1,1,1,1,1,2,0,0,"0","0",0
+"A20","doi_huy","Hà Nội","Đà Nẵng","","21:00","","","","Dạ, nhà xe đã ghi nhận yêu cầu đổi 2 vé từ thứ Sáu sang thứ Bảy, giữ nguyên chuyến 21:00. Nhân viên sẽ liên hệ xác nhận ạ.",1,1,1,0,1,0,1,1,0,0,0,"0","2",0
+"A21","dat_ve","Đà Nẵng","Hà Nội","2027-01-15","18:00","3","","","",1,1,1,1,1,1,1,1,2,0,0,"0","0",0
+"A22","ngoai_pham_vi","Đà Nẵng","Sa Pa","","","","","","Dạ, hiện nhà xe chưa phục vụ tuyến Đà Nẵng đi Sa Pa ạ.",1,1,1,0,1,0,1,1,0,0,0,"0","2",0
+"A23","ngoai_pham_vi","Hà Nội","Đà Nẵng","2026-12-08","","","","","Dạ, nhà xe hiện chỉ phục vụ vận chuyển hành khách, chưa nhận gửi hàng hóa ạ.",1,1,1,1,1,1,1,1,2,0,0,"0","2",1
+"A24","ngoai_pham_vi","","Sa Pa","","","","","","Dạ, nhà xe hiện chỉ phục vụ vận chuyển hành khách theo các chuyến cố định, chưa hỗ trợ thuê nguyên xe ạ.",1,1,1,1,1,1,1,1,2,0,0,"0","2",1
+"A25","dat_ve","Hà Nội","Sa Pa","2026-12-08","22:00","1","","","",1,1,1,1,1,1,1,1,2,0,0,"0","0",0
+"A26","dat_ve","Đà Nẵng","Hà Nội","2026-12-11","20:30","2","","","",1,1,1,0,1,1,1,0,0,0,0,"0","0",0
+"A27","doi_huy","Hà Nội","Đà Nẵng","2026-12-07","19:30","1","","","Dạ, nhà xe đã ghi nhận yêu cầu hủy vé của anh. Nhân viên sẽ liên hệ xác nhận, hiện vé chưa được xác nhận hủy ạ.",1,1,1,1,1,1,1,1,2,0,0,"0","2",1

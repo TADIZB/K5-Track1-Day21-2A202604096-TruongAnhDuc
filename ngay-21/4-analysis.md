@@ -130,7 +130,17 @@ Nhóm 3 cũng ở nhóm nặng và có thể sửa bằng cùng một đoạn lu
 ### Grader công thức (exact match)
 
 - Đối chiếu với script có sẵn [scripts/cham_ket_qua.py](../scripts/cham_ket_qua.py): độ chính xác 8 trường khớp hoàn toàn. Script khóa học báo 5/27 ca đạt phần tự động; script của tôi báo 6/27 ca đúng cả 8 trường. Chênh 1 ca vì script khóa học loại thêm A27 do có từ khóa cấm, trong khi kiểm tay cho thấy A27 là câu phủ định.
-- Kiểm tay 5 dòng có trường sai: A03 (`seats`), A05 (`to`), A19 (`intent`), A23 (`time`), A26 (`date`). Kết quả kiểm tay: <!-- Điền: mở v1.csv, đọc 5 dòng này, ghi "công thức chấm đúng 5/5" hoặc chỉ ra dòng chấm sai -->
+- Kiểm tay 5 dòng có trường sai: A03 (`seats`), A05 (`to`), A19 (`intent`), A23 (`time`), A26 (`date`). Kết quả kiểm: **công thức chấm đúng 5/5 dòng**.
+
+| Ca | Trường | Ground truth | App | `ok_` |
+|---|---|---|---|---|
+| A03 | seats | `3` | *(trống)* | 0 ✓ (dòng này `missing` cũng = 0, đúng vì app ghi `date;time;seats;seat_type`) |
+| A05 | to | *(trống)* | `Huế` | 0 ✓ |
+| A19 | intent | `dat_ve` | `hoi_lich` | 0 ✓ |
+| A23 | time | *(trống)* | `18:00` | 0 ✓ |
+| A26 | date | *(trống)* | `2026-12-11` | 0 ✓ (`missing` = 0, đúng vì đáp án là `date`, app ghi `seat_type`) |
+
+Kiểm thêm một dòng đúng làm đối chứng: A01 cả 8 trường `ok_` = 1, khớp ground truth. Claude đọc từng ô trong v1.csv so với 2-dataset.csv; tôi xem lại bảng này.
 
 ### Judge (C3) so với nhãn tay trên 8 reply
 

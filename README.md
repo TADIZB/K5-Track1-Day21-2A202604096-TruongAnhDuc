@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
+- Họ và tên: Trương Anh Đức
+- Mã học viên: 2A202604096
 - Bài đã chọn: A (Trợ lý đặt vé Nhà xe Đồng Hành)
 - Công cụ và model dùng cho Chat App v1 và v2: ChatGPT, model ChatGPT-6 (cùng model cho v1 và v2; Giám khảo chạy ở chat riêng)
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: trượt quality bar. Chỉ 4/27 ca đạt (15%), có **3 lỗi nghiêm trọng** (A04, A18, A23: app bịa giờ không có trong lịch), điểm reply 1,19/2.
+- Kết quả v2: **0 lỗi nghiêm trọng**, 10/27 ca đạt (37%), trích trường đúng cả 8 trường tăng từ 22% lên 70%. Có lỗi mới: 10 reply bị trống. 3 ca thụt lùi (A01, A07, A10), không ca nào thuộc nhóm nặng. Vẫn chưa qua ngưỡng 85%.
+- Quyết định: **Iterate.** Theo luật đã commit trước khi chạy: v2 chưa qua ngưỡng nên chưa Ship; tỷ lệ ca đạt tăng 22 điểm % (≥ 10) và lỗi nghiêm trọng giảm từ 3 xuống 0 nên không Revert. Bản v3 sẽ sửa reply trống và lỗi bỏ trống giờ rõ, rồi đo trên dataset v1.1 (31 ca).
