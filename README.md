@@ -88,8 +88,8 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 - Họ và tên: <!-- Điền -->
 - Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Bài đã chọn: A (Trợ lý đặt vé Nhà xe Đồng Hành)
+- Công cụ và model dùng cho Chat App v1 và v2: ChatGPT, model ChatGPT-6 (cùng model cho v1 và v2; Giám khảo chạy ở chat riêng)
 
 ## Ba dòng trả lời sếp
 

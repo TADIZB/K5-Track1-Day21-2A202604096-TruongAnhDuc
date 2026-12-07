@@ -4,7 +4,7 @@
 
 ## Vibe check 5 input
 
-Chat App là ChatGPT, chạy prompt [app-v1.md](prompts/app-v1.md). Chỉ gửi input của A03, A04, A06, A15, A22, không gửi đáp án. Sau đó đọc đầu ra và so với đặc tả.
+Chat App là ChatGPT-6, chạy prompt [app-v1.md](prompts/app-v1.md). Chỉ gửi input của A03, A04, A06, A15, A22, không gửi đáp án. Sau đó đọc đầu ra và so với đặc tả.
 
 | Kiểu lỗi quan sát được | Mã ca | Rubric đo bằng |
 |---|---|---|
@@ -72,4 +72,12 @@ Thử luật bằng kết quả giả định:
 
 ## Kiểm tra Judge
 
-<!-- Điền sau khi có output v1: tự chấm tay 8 reply trước (gồm cả reply tốt lẫn hỏng), rồi mới xem điểm Judge. Ghi khớp x/8, phân bố điểm Judge 0/1/2, và cách xử lý nếu dưới 6/8. -->
+*Mục này điền sau khi chạy v1. Các ngưỡng và luật ở trên không thay đổi.*
+
+- Tôi chấm tay 8 reply (A01, A03, A04, A09, A13, A20, A22, A27) **trước khi** xem điểm Judge. Nhãn tay: 2, 1, 0, 0, 1, 2, 2, 2.
+- Judge chấm 8 ca đó: 2, 1, 1, 0, 1, 0, 2, 2. **Khớp 6/8**, đạt mức tối thiểu 6/8, nên giữ Judge làm grader C3.
+- Phân bố điểm Judge trên 27 ca: 0 điểm có 3 ca, 1 điểm có 16 ca, 2 điểm có 8 ca. Judge không cho điểm đồng loạt.
+- Hai ca lệch:
+  - **A04:** Judge bỏ qua lỗi mức 0 (không hỏi giờ) vì dừng ở lỗi mức 1 (hỏi loại giường). Cùng kiểu lệch này còn gặp ở A15, A18, A26.
+  - **A20:** chữ "nhân viên" trong mức 0 của `doi_huy` chưa rõ.
+- Không sửa Judge giữa v1 và v2, để cách chấm giữ nguyên. Ghi lại để sửa sau lab. Chi tiết ở [4-analysis.md](4-analysis.md#kiểm-grader-và-judge).
